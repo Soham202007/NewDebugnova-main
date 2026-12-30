@@ -1,0 +1,12 @@
+{
+  "name": "debugnova-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install": "npm --prefix DebugNova-latest install",
+    "dev": "npm --prefix DebugNova-latest run dev",
+    "build": "npm --prefix DebugNova-latest run build",
+    "test": "npm --prefix DebugNova-latest run test",
+    "preview": "npm --prefix DebugNova-latest run preview"
+  }
+}
