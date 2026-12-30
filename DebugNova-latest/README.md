@@ -4,6 +4,10 @@ Created by **Soham chand**
 
 A React Python debugging education platform with browser-side execution, exercise checks, a six-level learning ladder, Beginner and Standard modes, presentation mode, and a nine-program evaluation.
 
+## Contributors
+
+- **Soham chand** ([@Soham202007](https://github.com/Soham202007))
+
 ## Run locally
 
 ```sh
